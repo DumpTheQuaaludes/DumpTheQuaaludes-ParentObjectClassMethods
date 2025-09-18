@@ -63,9 +63,21 @@ public class SampleClass {
     public boolean b;
 
     //    implement a custom .equals(SampleClass other){} method here.
+    public boolean equals(SampleClass other)
+    {
+        if(other.a != this.a || other.b != this.b)
+        {
+            return false;
+        }
 
+        return true;
+    }
 
     //    implement a custom .toString(){} method here.
-
+    @Override
+    public String toString()
+    {
+        return a + " " + b;
+    }
     
 }
